@@ -1,0 +1,38 @@
+# ============================================================
+# .gitignore for multiomics-crc
+# ============================================================
+
+# --- R session artifacts ---
+.Rhistory
+.RData
+.Rproj.user/
+.Rprofile
+
+# --- renv: track lockfile and activate script, NOT the library binaries ---
+renv/library/
+# (renv/activate.R and renv/settings.json should be tracked)
+
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+venv/
+env/
+.env
+
+# --- macOS ---
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# --- Generated results (not source code) ---
+results/
+*.log
+
+# --- Editor / IDE ---
+.vscode/
+.idea/
+*.swp
+*.swo
